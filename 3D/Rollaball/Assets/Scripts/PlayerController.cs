@@ -1,0 +1,24 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class PlayerController : MonoBehaviour {
+
+    private Rigidbody body;
+    private float movementX, movementY;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start() {
+        body = GetComponent<Rigidbody>();
+    }
+
+    void FixedUpdate() {
+        Vector3 movement = new Vector3(movementX, 0f, movementY);
+        body.AddForce(movement);
+    }
+
+    void OnMove(InputValue movementValue) {
+        Vector2 movement = movementValue.Get<Vector2>();
+        movementX = movement.x;
+        movementY = movement.y;
+    }
+}
