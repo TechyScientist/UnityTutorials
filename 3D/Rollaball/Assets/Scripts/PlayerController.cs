@@ -18,6 +18,12 @@ public class PlayerController : MonoBehaviour {
         body.AddForce(movement * speed);
     }
 
+    void OnTriggerEnter(Collider other) {
+        if(other.gameObject.CompareTag("Collectable")) {
+            other.gameObject.SetActive(false);
+        }
+    }
+
     void OnMove(InputValue movementValue) {
         Vector2 movement = movementValue.Get<Vector2>();
         movementX = movement.x;
