@@ -1,16 +1,22 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using TMPro;
 
 public class PlayerController : MonoBehaviour {
 
     public float speed = 0;
+    public TextMeshProUGUI scoreboard;
+    public GameObject collectables;
 
     private Rigidbody body;
     private float movementX, movementY;
+    private int score = 0, collectableCount;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         body = GetComponent<Rigidbody>();
+        collectableCount = collectables.transform.childCount;
+        UpdateScoreText();
     }
 
     void FixedUpdate() {
@@ -20,6 +26,8 @@ public class PlayerController : MonoBehaviour {
 
     void OnTriggerEnter(Collider other) {
         if(other.gameObject.CompareTag("Collectable")) {
+            score++;
+            UpdateScoreText();
             other.gameObject.SetActive(false);
         }
     }
@@ -28,5 +36,9 @@ public class PlayerController : MonoBehaviour {
         Vector2 movement = movementValue.Get<Vector2>();
         movementX = movement.x;
         movementY = movement.y;
+    }
+
+    void UpdateScoreText() {
+        scoreboard.text = "Score: " + score.ToString() + " / " + collectableCount.ToString();
     }
 }
