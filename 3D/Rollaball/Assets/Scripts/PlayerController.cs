@@ -3,6 +3,8 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour {
 
+    public float speed = 0;
+
     private Rigidbody body;
     private float movementX, movementY;
 
@@ -13,7 +15,7 @@ public class PlayerController : MonoBehaviour {
 
     void FixedUpdate() {
         Vector3 movement = new Vector3(movementX, 0f, movementY);
-        body.AddForce(movement);
+        body.AddForce(movement * speed);
     }
 
     void OnMove(InputValue movementValue) {
