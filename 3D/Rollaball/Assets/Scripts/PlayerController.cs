@@ -7,6 +7,7 @@ public class PlayerController : MonoBehaviour {
     public float speed = 0;
     public TextMeshProUGUI scoreboard;
     public GameObject collectables;
+    public GameObject winText;
 
     private Rigidbody body;
     private float movementX, movementY;
@@ -14,6 +15,7 @@ public class PlayerController : MonoBehaviour {
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
+        winText.SetActive(false);
         body = GetComponent<Rigidbody>();
         collectableCount = collectables.transform.childCount;
         UpdateScoreText();
@@ -40,5 +42,8 @@ public class PlayerController : MonoBehaviour {
 
     void UpdateScoreText() {
         scoreboard.text = "Score: " + score.ToString() + " / " + collectableCount.ToString();
+        if(score == collectableCount) {
+            winText.SetActive(true);
+        }
     }
 }
