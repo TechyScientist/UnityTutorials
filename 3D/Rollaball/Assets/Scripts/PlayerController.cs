@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour {
 
@@ -8,6 +9,7 @@ public class PlayerController : MonoBehaviour {
     public TextMeshProUGUI scoreboard;
     public GameObject collectables;
     public GameObject winText;
+    public GameObject lossText;
 
     private Rigidbody body;
     private float movementX, movementY;
@@ -16,6 +18,7 @@ public class PlayerController : MonoBehaviour {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         winText.SetActive(false);
+        lossText.SetActive(false);
         body = GetComponent<Rigidbody>();
         collectableCount = collectables.transform.childCount;
         UpdateScoreText();
@@ -27,7 +30,13 @@ public class PlayerController : MonoBehaviour {
     }
 
     void OnTriggerEnter(Collider other) {
-        if(other.gameObject.CompareTag("Collectable")) {
+
+        if(other.CompareTag("Enemy")) {
+            Destroy(gameObject);
+            lossText.SetActive(true);
+        }
+
+        else if(other.gameObject.CompareTag("Collectable")) {
             score++;
             UpdateScoreText();
             other.gameObject.SetActive(false);
@@ -43,6 +52,8 @@ public class PlayerController : MonoBehaviour {
     void UpdateScoreText() {
         scoreboard.text = "Score: " + score.ToString() + " / " + collectableCount.ToString();
         if(score == collectableCount) {
+            Destroy(GameObject.FindGameObjectWithTag("Enemy"));
+            transform.localScale = new Vector3(1.5f, 1.5f, 1.5f);
             winText.SetActive(true);
         }
     }
