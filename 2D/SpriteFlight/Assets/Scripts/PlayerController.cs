@@ -8,6 +8,7 @@ public class PlayerController : MonoBehaviour {
     public float maxSpeed = 5f;
     public float scoreMultiplier = 10f;
     public GameObject booster;
+    public GameObject explosion;
     public UIDocument ui;
 
     private Rigidbody2D body;
@@ -48,6 +49,7 @@ public class PlayerController : MonoBehaviour {
 
     void OnCollisionEnter2D(Collision2D collision) {
         if(collision.gameObject.CompareTag("Obstacle")) {
+            Instantiate(explosion, transform.position, transform.rotation);
             Destroy(gameObject);
         }
     }
