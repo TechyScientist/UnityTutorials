@@ -1,22 +1,33 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UIElements;
 
 public class PlayerController : MonoBehaviour {
 
     public float thrust = 1f;
     public float maxSpeed = 5f;
+    public float scoreMultiplier = 10f;
     public GameObject booster;
+    public UIDocument ui;
 
     private Rigidbody2D body;
+    private float time = 0f;
+    private float score = 0f;
+    private Label scoreLabel;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         body = GetComponent<Rigidbody2D>();
         booster.SetActive(false);
+        scoreLabel = ui.rootVisualElement.Q<Label>("ScoreLabel");
     }
 
     // Update is called once per frame
     void Update() {
+        time += Time.deltaTime;
+        score = Mathf.FloorToInt(time * scoreMultiplier);
+        scoreLabel.text = "Score: " + score.ToString();
         if(Mouse.current.leftButton.wasPressedThisFrame) {
             booster.SetActive(true);
         }
