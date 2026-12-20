@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
 public class PlayerController : MonoBehaviour {
@@ -15,6 +16,7 @@ public class PlayerController : MonoBehaviour {
     private float time = 0f;
     private float score = 0f;
     private Label scoreLabel;
+    private Button restart;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -22,6 +24,9 @@ public class PlayerController : MonoBehaviour {
         body = GetComponent<Rigidbody2D>();
         booster.SetActive(false);
         scoreLabel = ui.rootVisualElement.Q<Label>("ScoreLabel");
+        restart = ui.rootVisualElement.Q<Button>("RestartButton");
+        restart.style.display = DisplayStyle.None;
+        restart.clicked += ReloadScene;
     }
 
     // Update is called once per frame
@@ -51,6 +56,11 @@ public class PlayerController : MonoBehaviour {
         if(collision.gameObject.CompareTag("Obstacle")) {
             Instantiate(explosion, transform.position, transform.rotation);
             Destroy(gameObject);
+            restart.style.display = DisplayStyle.Flex;
         }
+    }
+
+    void ReloadScene() {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 }
