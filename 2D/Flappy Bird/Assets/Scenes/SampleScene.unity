@@ -132,6 +132,7 @@ GameObject:
   - component: {fileID: 403963595}
   - component: {fileID: 403963594}
   - component: {fileID: 403963593}
+  - component: {fileID: 403963598}
   m_Layer: 0
   m_Name: Bird
   m_TagString: Untagged
@@ -300,6 +301,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &403963598
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 403963592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d4b948ee17ec4904adb25db0668c579, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlyBehaviour
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
