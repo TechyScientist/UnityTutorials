@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 336212a31c2d34070a50e64f086f68a9
+guid: 3f01338925c014ee099445511e2c3967
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -287,8 +287,8 @@ TextureImporter:
   lightmap: 0
   compressionQuality: 50
   spriteMode: 2
-  spriteExtrude: 1
-  spriteMeshType: 1
+  spriteExtrude: 0
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -317,7 +317,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -359,18 +359,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 255
-        width: 145
-        height: 257
+        y: 256
+        width: 144
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8e3aaed37d8242430800000000000000
+      spriteID: 938224ceb663e4dc8956a41f615bec8a
       internalID: 3757172894055703528
       vertices: []
       indices: 
@@ -380,19 +380,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_1
       rect:
         serializedVersion: 2
-        x: 145
-        y: 255
-        width: 146
-        height: 257
+        x: 146
+        y: 256
+        width: 144
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6cf2e11914c797f40800000000000000
+      spriteID: 7207706391594479c8fc6c91ffbc311b
       internalID: 5726745022227689414
       vertices: []
       indices: 
@@ -402,19 +402,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_2
       rect:
         serializedVersion: 2
-        x: 291
-        y: 455
-        width: 170
-        height: 57
+        x: 292
+        y: 456
+        width: 168
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ba91f718d4da85090800000000000000
+      spriteID: ba5819db9c66749eda581ed1b0075dd4
       internalID: -8045490185900713557
       vertices: []
       indices: 
@@ -424,19 +424,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_3
       rect:
         serializedVersion: 2
-        x: 464
-        y: 492
-        width: 33
-        height: 20
+        x: 465
+        y: 493
+        width: 31
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8da68a8edecf463d0800000000000000
+      spriteID: a66ee0f6fdeef4dca955865c4df6dfc5
       internalID: -3214166135294891304
       vertices: []
       indices: 
@@ -446,19 +446,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_4
       rect:
         serializedVersion: 2
-        x: 501
-        y: 501
-        width: 9
-        height: 11
+        x: 502
+        y: 502
+        width: 7
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 426a19e2bbbbef3e0800000000000000
+      spriteID: 8b6743ce769114e2c902d1dd7f7fdf22
       internalID: -2017969170400827868
       vertices: []
       indices: 
@@ -468,19 +468,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_5
       rect:
         serializedVersion: 2
-        x: 501
-        y: 489
-        width: 9
-        height: 12
+        x: 502
+        y: 490
+        width: 7
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e3eeb9d899bbbf80800000000000000
+      spriteID: e9a3149d72cdc4f76aaadf364356360c
       internalID: -8089668239501630489
       vertices: []
       indices: 
@@ -490,19 +490,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_6
       rect:
         serializedVersion: 2
-        x: 461
-        y: 471
-        width: 42
-        height: 16
+        x: 462
+        y: 472
+        width: 40
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 58cc1ee4f31c81e80800000000000000
+      spriteID: b3a9ebee4f56b4171b9d985025e83b2a
       internalID: -8207597843232207739
       vertices: []
       indices: 
@@ -512,19 +512,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_7
       rect:
         serializedVersion: 2
-        x: 504
-        y: 475
-        width: 8
-        height: 12
+        x: 505
+        y: 476
+        width: 7
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 41f3e36ab02ba5ac0800000000000000
+      spriteID: b859083e08ed94c468f37eebfba3f99f
       internalID: -3865581567040667884
       vertices: []
       indices: 
@@ -534,19 +534,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_8
       rect:
         serializedVersion: 2
-        x: 461
-        y: 455
-        width: 42
-        height: 16
+        x: 462
+        y: 456
+        width: 40
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 98762c714ff71e970800000000000000
+      spriteID: 00303035b719343bba7a2fa564f2bc32
       internalID: 8782441434696542089
       vertices: []
       indices: 
@@ -556,19 +556,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_9
       rect:
         serializedVersion: 2
-        x: 504
-        y: 459
-        width: 8
-        height: 12
+        x: 505
+        y: 460
+        width: 7
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 81c1b301c0cfbd350800000000000000
+      spriteID: 76923e12e9cfe4b64b77d7a868a61627
       internalID: 6042700453789768728
       vertices: []
       indices: 
@@ -578,19 +578,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_10
       rect:
         serializedVersion: 2
-        x: 294
-        y: 431
-        width: 34
-        height: 23
+        x: 295
+        y: 432
+        width: 32
+        height: 21
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 21a737f87dbca9440800000000000000
+      spriteID: b28170c06a36b4b0a8950e819272133d
       internalID: 4943487667677657618
       vertices: []
       indices: 
@@ -600,19 +600,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_11
       rect:
         serializedVersion: 2
-        x: 328
-        y: 427
-        width: 60
-        height: 27
+        x: 329
+        y: 428
+        width: 58
+        height: 25
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bc7fcd3d8c4f22e70800000000000000
+      spriteID: d09b52e400eb743009cc5403b7a51688
       internalID: 9089096141372192715
       vertices: []
       indices: 
@@ -622,19 +622,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_12
       rect:
         serializedVersion: 2
-        x: 394
-        y: 431
-        width: 51
-        height: 23
+        x: 395
+        y: 432
+        width: 49
+        height: 21
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1a4e9ca078af979a0800000000000000
+      spriteID: b2667470a9eab4ae9955038386f27b3a
       internalID: -6234676751209208671
       vertices: []
       indices: 
@@ -644,19 +644,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_13
       rect:
         serializedVersion: 2
-        x: 448
-        y: 431
-        width: 44
-        height: 23
+        x: 449
+        y: 432
+        width: 42
+        height: 21
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ed7cb6165ea36afa0800000000000000
+      spriteID: 1ab1d10800e9f4102b781db1596f2b2c
       internalID: -5789875514081818658
       vertices: []
       indices: 
@@ -666,19 +666,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_14
       rect:
         serializedVersion: 2
-        x: 495
-        y: 433
-        width: 14
-        height: 20
+        x: 496
+        y: 434
+        width: 12
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 01d8c7f4b8e35fa90800000000000000
+      spriteID: 563187033f7454dbebdafe4aa803150d
       internalID: -7280844454519599856
       vertices: []
       indices: 
@@ -688,19 +688,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_15
       rect:
         serializedVersion: 2
-        x: 311
-        y: 408
-        width: 19
-        height: 14
+        x: 496
+        y: 423
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4ebd59277453ef870800000000000000
+      spriteID: 8596daa0ea38b4728b9b2e506b41eac1
       internalID: 8718464509617232868
       vertices: []
       indices: 
@@ -710,19 +710,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_16
       rect:
         serializedVersion: 2
-        x: 350
-        y: 396
-        width: 91
-        height: 26
+        x: 312
+        y: 409
+        width: 17
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 55f1fbde03fcbaa30800000000000000
+      spriteID: 51f8a3deb4d0643afacf247abc709a77
       internalID: 4227700484271447893
       vertices: []
       indices: 
@@ -732,19 +732,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_17
       rect:
         serializedVersion: 2
-        x: 495
-        y: 422
-        width: 7
-        height: 7
+        x: 351
+        y: 397
+        width: 89
+        height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3a613ed8344cd48a0800000000000000
+      spriteID: a02f650af84464639a14efecc315f935
       internalID: -6319178907708615005
       vertices: []
       indices: 
@@ -754,19 +754,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_18
       rect:
         serializedVersion: 2
-        x: 442
-        y: 414
-        width: 26
-        height: 7
+        x: 443
+        y: 415
+        width: 24
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 44a86376acb576430800000000000000
+      spriteID: 8fec87da628ba4a00ae7bf282339d7fd
       internalID: 3776087737446599236
       vertices: []
       indices: 
@@ -776,19 +776,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_19
       rect:
         serializedVersion: 2
-        x: 467
-        y: 414
-        width: 6
-        height: 7
+        x: 468
+        y: 415
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2d14b1ff552d37020800000000000000
+      spriteID: a178a0e1529a94a189e8a09f2361cb4d
       internalID: 2338443898329448914
       vertices: []
       indices: 
@@ -798,19 +798,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_20
       rect:
         serializedVersion: 2
-        x: 472
-        y: 414
-        width: 6
-        height: 7
+        x: 473
+        y: 415
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1c772f0ef5963a500800000000000000
+      spriteID: 541b764a2173143d5ada01bf598e2513
       internalID: 406284251910272961
       vertices: []
       indices: 
@@ -820,19 +820,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_21
       rect:
         serializedVersion: 2
-        x: 477
-        y: 414
-        width: 6
-        height: 7
+        x: 478
+        y: 415
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 141de638b666d7240800000000000000
+      spriteID: 72626c2147b0a4094a735f62ab7768d1
       internalID: 4791098190544687425
       vertices: []
       indices: 
@@ -842,19 +842,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_22
       rect:
         serializedVersion: 2
-        x: 486
-        y: 414
-        width: 6
-        height: 7
+        x: 487
+        y: 415
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ad9e7c13d1fb12f70800000000000000
+      spriteID: f14b428dde8eb4c8982e8212e2db23f9
       internalID: 9160813249158441434
       vertices: []
       indices: 
@@ -864,19 +864,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_23
       rect:
         serializedVersion: 2
-        x: 491
-        y: 414
-        width: 9
-        height: 7
+        x: 492
+        y: 415
+        width: 7
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 75a316ca0b478ff90800000000000000
+      spriteID: 6496dad87abd54d3fbbc38f8c42c3a4c
       internalID: -6919652525299647913
       vertices: []
       indices: 
@@ -886,19 +886,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_24
       rect:
         serializedVersion: 2
-        x: 499
-        y: 414
-        width: 6
-        height: 7
+        x: 500
+        y: 415
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dc82fc120e8016570800000000000000
+      spriteID: f72bfbe108fe1416283fdd0dfa929da5
       internalID: 8458051333911423181
       vertices: []
       indices: 
@@ -908,19 +908,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_25
       rect:
         serializedVersion: 2
-        x: 309
-        y: 404
-        width: 7
-        height: 8
+        x: 310
+        y: 405
+        width: 5
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ba716a6990ab8f080800000000000000
+      spriteID: 705144f4cf077448199bd435ff1123df
       internalID: -9153361692285593685
       vertices: []
       indices: 
@@ -930,19 +930,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_26
       rect:
         serializedVersion: 2
-        x: 315
-        y: 394
-        width: 9
-        height: 9
+        x: 316
+        y: 395
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9bb7ff6216de7dbe0800000000000000
+      spriteID: 00e3c4c4bf3a94a529fb6f51e144488d
       internalID: -1452431353281807431
       vertices: []
       indices: 
@@ -952,19 +952,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_27
       rect:
         serializedVersion: 2
-        x: 353
-        y: 364
-        width: 54
-        height: 31
+        x: 292
+        y: 379
+        width: 21
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 18548ab176a3723d0800000000000000
+      spriteID: 2033772e21c374baba2ff7ba63ae4fe2
       internalID: -3231549993094986367
       vertices: []
       indices: 
@@ -974,19 +974,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_28
       rect:
         serializedVersion: 2
-        x: 413
-        y: 364
-        width: 54
-        height: 31
+        x: 315
+        y: 372
+        width: 11
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b779c6b67932d2c70800000000000000
+      spriteID: f15b8c71e6f684a009d640b52242905f
       internalID: 8947847167904356219
       vertices: []
       indices: 
@@ -996,19 +996,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_29
       rect:
         serializedVersion: 2
-        x: 291
-        y: 378
-        width: 23
-        height: 11
+        x: 328
+        y: 379
+        width: 21
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 166ff2eed4fdd30c0800000000000000
+      spriteID: dc52e32f691344eb7a66e4d10cfebea2
       internalID: -4594270519046441375
       vertices: []
       indices: 
@@ -1018,19 +1018,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_30
       rect:
         serializedVersion: 2
-        x: 314
-        y: 371
-        width: 13
-        height: 20
+        x: 354
+        y: 365
+        width: 52
+        height: 29
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d8402dadca6ef87f0800000000000000
+      spriteID: ddd96d8754ffb49ad8389a3bc16a3e26
       internalID: -608013794591767411
       vertices: []
       indices: 
@@ -1040,19 +1040,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_31
       rect:
         serializedVersion: 2
-        x: 327
-        y: 378
-        width: 23
-        height: 11
+        x: 414
+        y: 365
+        width: 52
+        height: 29
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fd7ebd6235b224480800000000000000
+      spriteID: f3a9bd619dcc84d59a236cfb75021ee4
       internalID: -8916516676105934881
       vertices: []
       indices: 
@@ -1062,19 +1062,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_32
       rect:
         serializedVersion: 2
-        x: 291
-        y: 355
-        width: 42
-        height: 16
+        x: 292
+        y: 356
+        width: 40
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e7f08ffbf37d4ebf0800000000000000
+      spriteID: 2a330c9f0c3f148a0b29e4497b161a50
       internalID: -295875006695993474
       vertices: []
       indices: 
@@ -1084,19 +1084,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_33
       rect:
         serializedVersion: 2
-        x: 333
-        y: 355
-        width: 15
-        height: 16
+        x: 334
+        y: 356
+        width: 13
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a79045e29cf1199b0800000000000000
+      spriteID: 1f33a45331ea2470ab8e4bd736c606a6
       internalID: -5075240356143691398
       vertices: []
       indices: 
@@ -1106,19 +1106,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_34
       rect:
         serializedVersion: 2
-        x: 291
-        y: 333
-        width: 14
-        height: 20
+        x: 292
+        y: 334
+        width: 12
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 63785bff66b4db2f0800000000000000
+      spriteID: 0265cccb431374d719cc49d4e08798bb
       internalID: -955524640183843018
       vertices: []
       indices: 
@@ -1128,19 +1128,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_35
       rect:
         serializedVersion: 2
-        x: 305
-        y: 333
-        width: 14
-        height: 20
+        x: 306
+        y: 334
+        width: 12
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fd4d2e7f1a57d5150800000000000000
+      spriteID: f1e7cc2b248284c3b8d605c58039d5a7
       internalID: 5862971628415276255
       vertices: []
       indices: 
@@ -1150,19 +1150,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_36
       rect:
         serializedVersion: 2
-        x: 319
-        y: 333
-        width: 14
-        height: 20
+        x: 320
+        y: 334
+        width: 12
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f5789d95a0d3c39f0800000000000000
+      spriteID: ce3f0a65b0e5b4818ba79a21dd4df70c
       internalID: -487447544996460705
       vertices: []
       indices: 
@@ -1172,19 +1172,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_37
       rect:
         serializedVersion: 2
-        x: 333
-        y: 333
-        width: 14
-        height: 20
+        x: 334
+        y: 334
+        width: 12
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c81446bd9470de5f0800000000000000
+      spriteID: a5be19b27c1c5427499b10a505dac5f9
       internalID: -725915951141994100
       vertices: []
       indices: 
@@ -1194,19 +1194,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_38
       rect:
         serializedVersion: 2
-        x: 291
-        y: 309
-        width: 14
-        height: 20
+        x: 292
+        y: 310
+        width: 12
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7ae3159d17424f920800000000000000
+      spriteID: aecdf380a05a449a6ab905e08e7e354b
       internalID: 3023081321268330151
       vertices: []
       indices: 
@@ -1216,19 +1216,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_39
       rect:
         serializedVersion: 2
-        x: 305
-        y: 309
-        width: 14
-        height: 20
+        x: 306
+        y: 310
+        width: 12
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4877d5c5ac24b0d70800000000000000
+      spriteID: 7b5339b64094f482fafa76ee599727a5
       internalID: 9010368916385265540
       vertices: []
       indices: 
@@ -1238,19 +1238,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_40
       rect:
         serializedVersion: 2
-        x: 319
-        y: 309
-        width: 14
-        height: 20
+        x: 320
+        y: 310
+        width: 12
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6fb5becb54acdb5c0800000000000000
+      spriteID: abae682a1a6794b2082568da615ceeba
       internalID: -4197976876768338954
       vertices: []
       indices: 
@@ -1260,19 +1260,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_41
       rect:
         serializedVersion: 2
-        x: 333
-        y: 309
-        width: 14
-        height: 20
+        x: 334
+        y: 310
+        width: 12
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1d02805436db49330800000000000000
+      spriteID: 12c7a72f9c788476e83ceb8789cf647e
       internalID: 3716803826545074385
       vertices: []
       indices: 
@@ -1282,19 +1282,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_42
       rect:
         serializedVersion: 2
-        x: 291
-        y: 289
-        width: 18
-        height: 18
+        x: 292
+        y: 290
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2335032e4ce77e740800000000000000
+      spriteID: 97162a82147964025900190f1af9cf86
       internalID: 5181249280386552626
       vertices: []
       indices: 
@@ -1304,19 +1304,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_43
       rect:
         serializedVersion: 2
-        x: 310
-        y: 295
-        width: 9
-        height: 12
+        x: 311
+        y: 296
+        width: 7
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b7982e6fc1153e3b0800000000000000
+      spriteID: 12c1bdb61cbe8479fa0cff00c03f7181
       internalID: -5484450736364156549
       vertices: []
       indices: 
@@ -1326,19 +1326,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_44
       rect:
         serializedVersion: 2
-        x: 291
-        y: 271
-        width: 18
-        height: 18
+        x: 292
+        y: 272
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8ffb94577c10bf420800000000000000
+      spriteID: 005427968e126467b985425717bee1cb
       internalID: 2664725560697667576
       vertices: []
       indices: 
@@ -1348,19 +1348,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_45
       rect:
         serializedVersion: 2
-        x: 292
-        y: 259
-        width: 9
-        height: 12
+        x: 293
+        y: 260
+        width: 7
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 38cbe6de74b184db0800000000000000
+      spriteID: 52f8cfdb6affb4ed39efc10eab87cff4
       internalID: -4807562606477919101
       vertices: []
       indices: 
@@ -1370,19 +1370,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_46
       rect:
         serializedVersion: 2
-        x: 2
-        y: 195
-        width: 115
-        height: 59
+        x: 3
+        y: 196
+        width: 113
+        height: 57
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8249175800b76edf0800000000000000
+      spriteID: d26cf1d151f8c4f67b09348b77e29033
       internalID: -151298295301303256
       vertices: []
       indices: 
@@ -1392,19 +1392,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_47
       rect:
         serializedVersion: 2
-        x: 120
-        y: 231
-        width: 24
-        height: 24
+        x: 121
+        y: 232
+        width: 22
+        height: 22
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d5a756cc18b7db440800000000000000
+      spriteID: e47c315bf65f7478590328d81a73f10e
       internalID: 4953250962587613789
       vertices: []
       indices: 
@@ -1414,19 +1414,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_48
       rect:
         serializedVersion: 2
-        x: 120
-        y: 207
-        width: 24
-        height: 24
+        x: 121
+        y: 208
+        width: 22
+        height: 22
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d16b26b9a61b66120800000000000000
+      spriteID: 0686e1c975aaf4eb9b2f1dac2ad14bae
       internalID: 2406806122307696157
       vertices: []
       indices: 
@@ -1436,19 +1436,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_49
       rect:
         serializedVersion: 2
-        x: 120
-        y: 191
-        width: 15
-        height: 16
+        x: 121
+        y: 192
+        width: 13
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e44346244619e9c80800000000000000
+      spriteID: f8827dc934edb409889dbea9a9948bc8
       internalID: -8314048002282736562
       vertices: []
       indices: 
@@ -1458,19 +1458,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_50
       rect:
         serializedVersion: 2
-        x: 136
-        y: 195
-        width: 9
-        height: 12
+        x: 137
+        y: 196
+        width: 7
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0163be33862b1db60800000000000000
+      spriteID: a77ffb2ba52f0409c8c47958456e10f8
       internalID: 7769186992808211984
       vertices: []
       indices: 
@@ -1481,18 +1481,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 28
-        width: 27
-        height: 162
+        y: 29
+        width: 26
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 42aa616426db08bd0800000000000000
+      spriteID: 4f4917a2bf35948feab6cde4750b128b
       internalID: -2629893952604034524
       vertices: []
       indices: 
@@ -1502,19 +1502,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_52
       rect:
         serializedVersion: 2
-        x: 27
-        y: 28
-        width: 28
-        height: 162
+        x: 28
+        y: 29
+        width: 26
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 105cd84f611e305c0800000000000000
+      spriteID: 1e715ded7207d4cd18c8fbda9a1a445a
       internalID: -4250306134599154431
       vertices: []
       indices: 
@@ -1524,19 +1524,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_53
       rect:
         serializedVersion: 2
-        x: 55
-        y: 28
-        width: 28
-        height: 162
+        x: 56
+        y: 29
+        width: 26
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 464b573d18b0b5030800000000000000
+      spriteID: 802cc610ea3804366a3221fd36ed3aaa
       internalID: 3484391388927603812
       vertices: []
       indices: 
@@ -1546,19 +1546,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_54
       rect:
         serializedVersion: 2
-        x: 83
-        y: 28
-        width: 28
-        height: 162
+        x: 84
+        y: 29
+        width: 26
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2d8e4cfc82bc97e60800000000000000
+      spriteID: e280a32644121438c9141d8906209c93
       internalID: 7960617192498981074
       vertices: []
       indices: 
@@ -1568,19 +1568,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_55
       rect:
         serializedVersion: 2
-        x: 114
-        y: 170
-        width: 19
-        height: 14
+        x: 115
+        y: 171
+        width: 17
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 495e0598c2ac13730800000000000000
+      spriteID: 7482fe8cb6dbd422a8723c9ea729a2b0
       internalID: 3977182238576010644
       vertices: []
       indices: 
@@ -1590,19 +1590,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_56
       rect:
         serializedVersion: 2
-        x: 137
-        y: 167
-        width: 8
-        height: 23
+        x: 138
+        y: 168
+        width: 6
+        height: 21
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cb8ec086d8e7ea710800000000000000
+      spriteID: 3f56001a902fe4236aa2374124f93619
       internalID: 1706440454621161660
       vertices: []
       indices: 
@@ -1612,19 +1612,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_57
       rect:
         serializedVersion: 2
-        x: 114
-        y: 144
-        width: 19
-        height: 14
+        x: 115
+        y: 145
+        width: 17
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 03aac5c97eb319340800000000000000
+      spriteID: e959a908042ea49ffba0f70ae52125f2
       internalID: 4868738538111019568
       vertices: []
       indices: 
@@ -1634,19 +1634,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_58
       rect:
         serializedVersion: 2
-        x: 137
-        y: 155
-        width: 8
-        height: 9
+        x: 138
+        y: 156
+        width: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c515fa39051cfd2c0800000000000000
+      spriteID: aa0300d2dba6240fbb9d74ae201e1a11
       internalID: -4404589358725770916
       vertices: []
       indices: 
@@ -1656,19 +1656,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_59
       rect:
         serializedVersion: 2
-        x: 137
-        y: 140
-        width: 8
-        height: 15
+        x: 138
+        y: 141
+        width: 6
+        height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bbaca428aaa31eb30800000000000000
+      spriteID: bf21cb081f1a6480580e02ac7437de0b
       internalID: 4314794422002436795
       vertices: []
       indices: 
@@ -1678,19 +1678,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_60
       rect:
         serializedVersion: 2
-        x: 114
-        y: 118
-        width: 19
-        height: 14
+        x: 115
+        y: 119
+        width: 17
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b45d524ed81ee5060800000000000000
+      spriteID: a65c4cfc9286440f7adb3af8c9fe3a11
       internalID: 6944235674986206539
       vertices: []
       indices: 
@@ -1700,19 +1700,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_61
       rect:
         serializedVersion: 2
-        x: 137
-        y: 129
-        width: 8
-        height: 9
+        x: 138
+        y: 130
+        width: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 61c96a3b0d5161f70800000000000000
+      spriteID: 2efc0ce8c66544d988ee165714b8a4cf
       internalID: 9157530878415903766
       vertices: []
       indices: 
@@ -1722,19 +1722,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_62
       rect:
         serializedVersion: 2
-        x: 137
-        y: 120
-        width: 8
-        height: 9
+        x: 138
+        y: 121
+        width: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a1a70d556e3263a80800000000000000
+      spriteID: dc22d99b951f043328d048222cef4dc0
       internalID: -8487556975543944678
       vertices: []
       indices: 
@@ -1744,19 +1744,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_63
       rect:
         serializedVersion: 2
-        x: 137
-        y: 113
-        width: 7
-        height: 7
+        x: 138
+        y: 114
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 31d9552c224e607a0800000000000000
+      spriteID: 3144dec7ce7164ae9bfc0810cdf02603
       internalID: -6411186181574910701
       vertices: []
       indices: 
@@ -1766,19 +1766,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_64
       rect:
         serializedVersion: 2
-        x: 114
-        y: 92
-        width: 19
-        height: 14
+        x: 115
+        y: 93
+        width: 17
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: edd9ae2dc7d627790800000000000000
+      spriteID: dbde96026d28f4111ba2fb942ef3a6eb
       internalID: -7533838843755455010
       vertices: []
       indices: 
@@ -1788,19 +1788,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_65
       rect:
         serializedVersion: 2
-        x: 137
-        y: 103
-        width: 8
-        height: 9
+        x: 138
+        y: 104
+        width: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d5ee4d51179f125d0800000000000000
+      spriteID: 22dac698eb29242e99da773534d6ab37
       internalID: -3088913605306552739
       vertices: []
       indices: 
@@ -1810,19 +1810,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_66
       rect:
         serializedVersion: 2
-        x: 137
-        y: 94
-        width: 8
-        height: 9
+        x: 138
+        y: 95
+        width: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 48d31d2f78d1ec0c0800000000000000
+      spriteID: 4bb3ab2fbea554e45a59b72c750eb3d6
       internalID: -4553669703493403260
       vertices: []
       indices: 
@@ -1832,19 +1832,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_67
       rect:
         serializedVersion: 2
-        x: 114
-        y: 66
-        width: 19
-        height: 14
+        x: 115
+        y: 67
+        width: 17
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 818a32d16e32ea520800000000000000
+      spriteID: 82f00459d21b6498691cd6ff99125a8f
       internalID: 2715147096589314072
       vertices: []
       indices: 
@@ -1854,19 +1854,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_68
       rect:
         serializedVersion: 2
-        x: 137
-        y: 77
-        width: 8
-        height: 9
+        x: 138
+        y: 78
+        width: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9fbc2e9625e4657e0800000000000000
+      spriteID: 9ac3b53ada8854ff59a1f9c892a96962
       internalID: -1777146887080326151
       vertices: []
       indices: 
@@ -1876,19 +1876,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_69
       rect:
         serializedVersion: 2
-        x: 137
-        y: 68
-        width: 8
-        height: 9
+        x: 138
+        y: 69
+        width: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9faa3095ba4bddc70800000000000000
+      spriteID: d21ff4087882c433ea620b6eaafa1c1a
       internalID: 8997546278581938937
       vertices: []
       indices: 
@@ -1898,19 +1898,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_70
       rect:
         serializedVersion: 2
-        x: 111
-        y: 36
-        width: 24
-        height: 24
+        x: 112
+        y: 37
+        width: 22
+        height: 22
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c3ed9023586960290800000000000000
+      spriteID: ec9c154189c2042b48f1b3e4a596e3fa
       internalID: -7924480995497484740
       vertices: []
       indices: 
@@ -1920,19 +1920,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_71
       rect:
         serializedVersion: 2
-        x: 135
-        y: 38
-        width: 10
-        height: 20
+        x: 136
+        y: 39
+        width: 8
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 36b52d024b616e860800000000000000
+      spriteID: 42183a9b8c2b547189174a34410ff650
       internalID: 7558753987488537443
       vertices: []
       indices: 
@@ -1942,19 +1942,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_72
       rect:
         serializedVersion: 2
-        x: 111
-        y: 12
-        width: 24
-        height: 24
+        x: 112
+        y: 13
+        width: 22
+        height: 22
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cbc4b87e2452111c0800000000000000
+      spriteID: 67dc5916c975b4307a304a2b9ee3ad47
       internalID: -4534802380502643524
       vertices: []
       indices: 
@@ -1964,19 +1964,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_73
       rect:
         serializedVersion: 2
-        x: 136
-        y: 12
-        width: 9
-        height: 12
+        x: 139
+        y: 25
+        width: 5
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8593f210d946b6150800000000000000
+      spriteID: 86a6a5626af094fdcb82e169b5b508a9
       internalID: 5866893565072718168
       vertices: []
       indices: 
@@ -1986,19 +1986,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_74
       rect:
         serializedVersion: 2
-        x: 138
-        y: 24
-        width: 7
+        x: 3
+        y: 9
+        width: 17
         height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e8707a125f6605880800000000000000
+      spriteID: ab7bc4ce5df784baeb69d71a5c656571
       internalID: -8624280083396884594
       vertices: []
       indices: 
@@ -2008,19 +2008,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_75
       rect:
         serializedVersion: 2
-        x: 2
-        y: 8
-        width: 19
-        height: 14
+        x: 31
+        y: 9
+        width: 17
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a431f3883d6af8a20800000000000000
+      spriteID: 67ade4fe70ca742ca84b3141cb82b113
       internalID: 3066853298716742474
       vertices: []
       indices: 
@@ -2030,19 +2030,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_76
       rect:
         serializedVersion: 2
-        x: 30
-        y: 8
-        width: 19
-        height: 14
+        x: 59
+        y: 9
+        width: 17
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9da43c77019b54d40800000000000000
+      spriteID: a9204664c1c5c448bb99f7ab7685b09c
       internalID: 5568059994693389017
       vertices: []
       indices: 
@@ -2052,19 +2052,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_77
       rect:
         serializedVersion: 2
-        x: 58
-        y: 8
-        width: 19
-        height: 14
+        x: 87
+        y: 9
+        width: 17
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8dcc2308317762d30800000000000000
+      spriteID: 7a79a2e3d63444c91bec56960c789c2c
       internalID: 4406340211067505880
       vertices: []
       indices: 
@@ -2074,19 +2074,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_78
       rect:
         serializedVersion: 2
-        x: 86
-        y: 8
-        width: 19
-        height: 14
+        x: 137
+        y: 13
+        width: 7
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 534db5a840df99470800000000000000
+      spriteID: 702f93d6cf9e64a8a95b002dc5ac1afc
       internalID: 8402024775779341365
       vertices: []
       indices: 
@@ -2096,19 +2096,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_79
       rect:
         serializedVersion: 2
-        x: 111
-        y: 3
-        width: 18
-        height: 9
+        x: 112
+        y: 4
+        width: 16
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2f4ecc45622fd8bf0800000000000000
+      spriteID: 0570502bff1b9496fb998b055872478f
       internalID: -320333752028044046
       vertices: []
       indices: 
@@ -2118,19 +2118,19 @@ TextureImporter:
       name: Flappy Bird Sprite Sheet_80
       rect:
         serializedVersion: 2
-        x: 130
-        y: 0
-        width: 9
-        height: 12
+        x: 131
+        y: 1
+        width: 7
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e1af89bc36801db0800000000000000
+      spriteID: c704d211f94a446b193ef839dc49a31a
       internalID: -4823207605544443417
       vertices: []
       indices: 
@@ -2140,7 +2140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: cdc65e205058e4bbb8ef5841f623c6e5
     internalID: 0
     vertices: []
     indices: 
@@ -2148,7 +2148,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: True
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Flappy Bird Sprite Sheet_0: 3757172894055703528
       Flappy Bird Sprite Sheet_1: 5726745022227689414
