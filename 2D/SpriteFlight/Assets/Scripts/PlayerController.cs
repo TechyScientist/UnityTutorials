@@ -10,7 +10,6 @@ public class PlayerController : MonoBehaviour {
     public float scoreMultiplier = 10f;
     public GameObject booster;
     public GameObject explosion;
-    public GameObject walls;
     public UIDocument ui;
 
     private Rigidbody2D body;
@@ -57,7 +56,6 @@ public class PlayerController : MonoBehaviour {
         if(collision.gameObject.CompareTag("Obstacle")) {
             Instantiate(explosion, transform.position, transform.rotation);
             Destroy(gameObject);
-            Destroy(walls);
             restart.style.display = DisplayStyle.Flex;
         }
     }
