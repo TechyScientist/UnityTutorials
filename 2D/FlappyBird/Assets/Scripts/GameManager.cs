@@ -1,6 +1,8 @@
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+[NoAutoStaticsCleanup]
 public class GameManager : MonoBehaviour {
 
     public static GameManager instance;
