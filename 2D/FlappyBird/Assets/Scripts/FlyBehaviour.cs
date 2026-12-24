@@ -23,4 +23,8 @@ public class FlyBehaviour : MonoBehaviour {
     void FixedUpdate() {
         transform.rotation = Quaternion.Euler(0, 0, body.linearVelocityY * rotationSpeed);
     }
+
+    void OnCollisionEnter2D(Collision2D collision) {
+        GameManager.instance.GameOver();
+    }
 }
